@@ -8,6 +8,8 @@ To be most useful to the discussion, use cases should document at least:
 3. What class of users or what usage scenario is still not well served neither by sequential navigation nor by spatial navigation
 4. In what way do sequential navigation and by spatial navigation fail the user
 
+For more context about the need for this, see https://github.com/WICG/spatial-navigation/issues/10
+
 ## Example 1
 
 Lorem ipsum…
