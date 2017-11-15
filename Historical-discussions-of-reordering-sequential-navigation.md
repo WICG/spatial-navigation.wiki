@@ -20,6 +20,22 @@ tab-index-group: <signed number>;`
 
 The [discussion also covers](https://github.com/tomhodgins) an existing polyfill of `nav-index` by its author.
 
+## CSS-WG issue #1764 (Add a property controlling the navigation order)
+### Link
+https://github.com/w3c/csswg-drafts/issues/1764
+### Summary
+A split from CSS-WG issue #1748 to discuss one of the specific proposals: `nav-order: strutural | visual;`
+
+## 2016-06 disucssion on www-style
+### Link
+Initial message by @LJWatson
+* https://lists.w3.org/Archives/Public/www-style/2016Jun/0119.html
+Key Responses:
+* https://lists.w3.org/Archives/Public/www-style/2016Jun/0123.html
+* https://lists.w3.org/Archives/Public/www-style/2016Jun/0124.html
+* https://lists.w3.org/Archives/Public/www-style/2016Jun/0125.html
+### Summary
+Discussion of a possible `tab-order: dom | flex` property, of how this isn't a flexbox specific problem, of how "visual order" isn't necessarily a single unambigious thing, and of how spatial navigation may be a better answer.
 
 ## Add more here
 ### Link
