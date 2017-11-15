@@ -26,6 +26,12 @@ https://github.com/w3c/csswg-drafts/issues/1764
 ### Summary
 A split from CSS-WG issue #1748 to discuss one of the specific proposals: `nav-order: strutural | visual;`
 
+## CSS-WG Issue #1949 (Scoping navigation/focus subtrees (nav-dir, etc.))
+### Link
+https://github.com/w3c/csswg-drafts/issues/1949
+### Summary
+Proposing a `nav-context:  ignore (default) | relative | absolute;` property to scope the index-based proposed sequential-navigation reordering properties to a sub tree.
+
 ## 2016-06 disucssion on www-style
 ### Link
 Initial message by @LJWatson
