@@ -30,6 +30,7 @@ A split from CSS-WG issue #1748 to discuss one of the specific proposals: `nav-o
 ### Link
 Initial message by @LJWatson
 * https://lists.w3.org/Archives/Public/www-style/2016Jun/0119.html
+
 Key Responses:
 * https://lists.w3.org/Archives/Public/www-style/2016Jun/0123.html
 * https://lists.w3.org/Archives/Public/www-style/2016Jun/0124.html
