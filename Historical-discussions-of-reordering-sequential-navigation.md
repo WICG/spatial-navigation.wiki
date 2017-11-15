@@ -2,6 +2,8 @@
 
 Whether and how authors should be provided tools to influence the order of sequential navigation has been brought up in many groups many times. This page is an attempt at documenting them, to save time when someone wants to research the topic. Contributions welcome.
 
+For more context about the need for this, see https://github.com/WICG/spatial-navigation/issues/10
+
 ## 2017-11-08 CSSWG discussion
 ### Link
 https://logs.csswg.org/irc.w3.org/css/2017-11-07/#e907534
