@@ -42,7 +42,21 @@ Key Responses:
 * https://lists.w3.org/Archives/Public/www-style/2016Jun/0124.html
 * https://lists.w3.org/Archives/Public/www-style/2016Jun/0125.html
 ### Summary
-Discussion of a possible `tab-order: dom | flex` property, of how this isn't a flexbox specific problem, of how "visual order" isn't necessarily a single unambigious thing, and of how spatial navigation may be a better answer.
+Discussion of a possible `tab-order: dom | flex` property, of how this isn't a flexbox specific problem, of how "visual order" isn't necessarily a single unambiguous thing, and of how spatial navigation may be a better answer.
+
+## 2012-06 disucssion on www-style
+### Link
+Initial message by @fantasai
+* https://lists.w3.org/Archives/Public/www-style/2012Jun/0478.html
+* https://lists.w3.org/Archives/Public/www-style/2012Jul/0046.html
+
+Key Responses:
+* https://lists.w3.org/Archives/Public/www-style/2012Jun/0479.html
+* https://lists.w3.org/Archives/Public/www-style/2012Jun/0480.html
+
+### Summary
+Discussion about `tab-order: tree(or normal) | visual` property for making the focus navigation be affected by "visual order".
+The discussion ended with the possibility of extending the 'nav-index' property (deprecated for now) in CSS3 UI.
 
 ## Add more here
 ### Link
