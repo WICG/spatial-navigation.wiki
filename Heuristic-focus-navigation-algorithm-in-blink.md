@@ -12,7 +12,7 @@ There is only one moving focus in the top-level browsing context.
 - Initially focused element: the element which is a starting point of the spatial focus navigation
 - Currently focused element: the element which has focus
 - Previously focused element: the element which had focus right before the currently focused element
-- Next focusing element: the element which the focus will move to
+- Next focused element: the element which the focus will move to
 - Navigation direction: the direction where the focus will go caused by pressing the keyboard.
 - Candidate elements: the elements which can get focus from the currently focused element.
 
