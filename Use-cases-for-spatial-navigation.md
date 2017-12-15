@@ -22,6 +22,8 @@ Listing examples here is a good start, but ideally each use case should be liste
       * Focus moves to the last focused element, not to the nearest element.
    * Focus navigation from the child group to the parent group
       * Focus moves to the nearest element.
+* Related pages
+   * Navigation on the grouping widgets: https://developer.mozilla.org/en-US/docs/Web/Accessibility/Keyboard-navigable_JavaScript_widgets
 
 ## Future use cases
 * Spatial navigation for the circular layout
