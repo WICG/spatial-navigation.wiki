@@ -1,6 +1,6 @@
 ## Heuristic focus navigation algorithm in blink
 
-This describes the heuristic focus navigation algorithm implemented in blink. This can be a reference about the basic focus navigation heuristic for the spatial navigation.
+This describes the heuristic focus navigation algorithm implemented in blink. This can be a reference to the basic focus navigation heuristic for the spatial navigation.
 
 ### [ Precondition ]
 There is only one moving focus in the top-level browsing context.
@@ -54,7 +54,7 @@ There is only one moving focus in the top-level browsing context.
 
       ![](https://github.com/WICG/spatial-navigation/blob/master/images/exit-entry-point.JPG)
 
-   2) Calculate the distance between the entry point and the end point for each candidate element.
+   2) Calculate the distance between the exit point and the entry point for each candidate element.
 
       The Distance function is:
 
