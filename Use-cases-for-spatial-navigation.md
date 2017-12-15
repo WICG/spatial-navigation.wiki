@@ -23,9 +23,5 @@ Listing examples here is a good start, but ideally each use case should be liste
    * Focus navigation from the child group to the parent group
       * Focus moves to the nearest element.
 
-## Real use cases
-* Youtube TV: https://tv.youtube.com/welcome/
-
 ## Future use cases
-* Google Calendar
 * Spatial navigation for the circular layout
