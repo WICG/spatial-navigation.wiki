@@ -52,6 +52,8 @@ There is only one moving focus in the top-level browsing context.
       - Select the exit point from the currently focused element.
       - Select the entry point from the candidate element.
 
+      
+
    2) Calculate the distance between the entry point and the end point for each candidate element.
 
       The Distance function is:
