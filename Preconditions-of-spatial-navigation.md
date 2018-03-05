@@ -4,3 +4,7 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 - The default container is the document element of a browsing context’s document (not limited to the top-level browsing context) or a scroll container.
 - Scrollable area is focusable.
 - Candidates are focusable elements within the certain container.
+
+## Need to be decided
+- Does the spatnav container delegates focus to the element inside it?
+- ...
