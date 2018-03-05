@@ -5,6 +5,6 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 - Scrollable area is focusable.
 - Candidates are focusable elements within the certain container.
 
-## Need to be decided
+## Points to be considered
 - Does the spatnav container delegates focus to the element inside it?
 - ...
