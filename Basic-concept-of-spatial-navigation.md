@@ -2,8 +2,8 @@
 _SpatNav Spec is too complicated, so we need to list up the preconditions for the spec._
 
 - The default container is the document element of a browsing context’s document (not limited to the top-level browsing context) or a scroll container.
-- Scrollable area is focusable.
-- Candidates are focusable elements which are visible within the scrollport of a certain container.
+- The scrollable area is focusable.
+- Candidates are focusable elements which are visible within the scrollport of a specific container.
 
 ## Points to be considered
 - Does the spatnav container delegates focus to the element inside it?
@@ -11,16 +11,23 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 
 # Core Features of Spatial Navigation
 1. Spatial focus navigation heuristic
-   - The basic spatial navigation behavior supported by browser.
+  * Feature: The basic spatial navigation behavior supported by the browser.
 2. Activating Spatial Navigation: 'spatial-navigation'
 3. Creating container: 'spatnav-container'
 4. NavigationEvent
-    - Cover the edge cases of SpatNav heuristic
-    - SpatNav customization
+  * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling)_.
+    * Moving the focus: navbeforefocus, navnotarget
+    * Scrolling: navbeforescroll
+
+  * Purpose
+    * Cover the edge cases of SpatNav heuristic
+    * SpatNav customization
 
 5. JS API
-    - Cover the edge cases of SpatNav heuristic
-    - SpatNav customization (not sure..)
+  * Feature: Find the best candidate which will gain the focus.
+  * Purpose
+    * Cover the edge cases of SpatNav heuristic
+    * SpatNav customization (not sure..)
 
 ## Points to be considered
-- Is directly moving the focus to the invisible focusable within the scrollable spatanv container the core feature?
+* Is directly moving the focus to the invisible focusable within the scrollable spatanv container the core feature?
