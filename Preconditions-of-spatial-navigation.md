@@ -7,4 +7,4 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 
 ## Points to be considered
 - Does the spatnav container delegates focus to the element inside it?
-- ...
+- Do candidates need to consider the invisible focusable element within the spatnav container?
