@@ -16,18 +16,19 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 ## 3. Creating container: 'spatnav-container'
 ## 4. NavigationEvent
   * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling)_.
-    * Moving the focus: navbeforefocus, navnotarget
-    * Scrolling: navbeforescroll
+    * Moving the focus: `navbeforefocus`, `navnotarget`
+    * Scrolling: `navbeforescroll`
 
   * Purpose
     * Cover the edge cases of SpatNav heuristic
-    * SpatNav customization
+      * Using `navbeforescroll`: Move the focus directly to a candidate without scrolling. (But how?)
+    * SpatNav customization      
+      * Using `navnotarget`: When there is any candidate at the end of scroll, move the focus to the first element within the spatnav container. (related to the previously proposed "nav-loop")
 
 ## 5. JS API
   * Feature: Find the best candidate which will gain the focus.
   * Purpose
     * Cover the edge cases of SpatNav heuristic
-       * Move the focus 
     * SpatNav Navigation algorithm customization
        * Apply the other spatial focus navigation algorithm. (related to the previously proposed "nav-rule")
 
