@@ -1,4 +1,4 @@
-# Preconditions of Spatial Navigation
+# Preconditions
 _SpatNav Spec is too complicated, so we need to list up the preconditions for the spec._
 
 - The default container is the document element of a browsing context’s document (not limited to the top-level browsing context) or a scroll container.
@@ -9,7 +9,7 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 - Does the spatnav container delegates focus to the element inside it?
 - Do candidates need to consider the invisible focusable element within the spatnav container?
 
-# Core Features of Spatial Navigation
+# Core Features
 ## 1. Spatial focus navigation heuristic
   * Feature: The basic spatial navigation behavior supported by the browser.
 ## 2. Activating Spatial Navigation: 'spatial-navigation'
