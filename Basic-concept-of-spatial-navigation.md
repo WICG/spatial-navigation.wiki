@@ -27,7 +27,9 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
   * Feature: Find the best candidate which will gain the focus.
   * Purpose
     * Cover the edge cases of SpatNav heuristic
-    * SpatNav customization (not sure..)
+       * Move the focus 
+    * SpatNav Navigation algorithm customization
+       * Apply the other spatial focus navigation algorithm. (related to the previously proposed "nav-rule")
 
 ## Points to be considered
-* Is directly moving the focus to the invisible focusable within the scrollable spatanv container the core feature?
+* Is there a way to move the focus directly to the invisible focusable within the scrollable spatanv container?
