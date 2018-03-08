@@ -10,11 +10,11 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 - Do candidates need to consider the invisible focusable element within the spatnav container?
 
 # Core Features of Spatial Navigation
-1. Spatial focus navigation heuristic
+## 1. Spatial focus navigation heuristic
   * Feature: The basic spatial navigation behavior supported by the browser.
-2. Activating Spatial Navigation: 'spatial-navigation'
-3. Creating container: 'spatnav-container'
-4. NavigationEvent
+## 2. Activating Spatial Navigation: 'spatial-navigation'
+## 3. Creating container: 'spatnav-container'
+## 4. NavigationEvent
   * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling)_.
     * Moving the focus: navbeforefocus, navnotarget
     * Scrolling: navbeforescroll
@@ -23,7 +23,7 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
     * Cover the edge cases of SpatNav heuristic
     * SpatNav customization
 
-5. JS API
+## 5. JS API
   * Feature: Find the best candidate which will gain the focus.
   * Purpose
     * Cover the edge cases of SpatNav heuristic
