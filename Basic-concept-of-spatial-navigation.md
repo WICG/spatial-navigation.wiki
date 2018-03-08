@@ -9,7 +9,7 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 - Does the spatnav container delegates focus to the element inside it?
 - Do candidates need to consider the invisible focusable element within the spatnav container?
 
-# Core Features of Spatial Navigation (a.k.a. spatnav)
+# Core Features of Spatial Navigation
 1. Spatial focus navigation heuristic
    - The basic spatial navigation behavior supported by browser.
 2. Activating Spatial Navigation: 'spatial-navigation'
