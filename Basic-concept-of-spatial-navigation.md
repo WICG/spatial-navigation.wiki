@@ -13,7 +13,14 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 ## 1. Spatial focus navigation heuristic
   * Feature: The basic spatial navigation behavior supported by the browser.
 ## 2. Activating Spatial Navigation: 'spatial-navigation'
+  * Feature: Make sure that spatial navigation works on the page.
+  * Issue
+    * Do we need 'deactive' feature?
+    * If the browser supports spatial navigation, is this feature needed?
 ## 3. Creating container: 'spatnav-container'
+  * Feature: Make the elements within a container take higher priority when searching the best candidate.
+  * Issue
+    * Do we need 'delegate focus' option for the container?
 ## 4. NavigationEvent
   * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling, nothing)_.
     * Moving the focus: `navbeforefocus`
