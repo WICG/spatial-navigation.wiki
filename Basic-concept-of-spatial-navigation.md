@@ -15,9 +15,10 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 ## 2. Activating Spatial Navigation: 'spatial-navigation'
 ## 3. Creating container: 'spatnav-container'
 ## 4. NavigationEvent
-  * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling)_.
-    * Moving the focus: `navbeforefocus`, `navnotarget`
+  * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling, nothing)_.
+    * Moving the focus: `navbeforefocus`
     * Scrolling: `navbeforescroll`
+    * Nothing: `navnotarget`
 
   * Purpose
     * Cover the edge cases of SpatNav heuristic
