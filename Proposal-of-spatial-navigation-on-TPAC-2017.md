@@ -1,3 +1,5 @@
+# Proposal of customizing spatial navigation
+
 Hyojin and Jihye proposed spatial navigation at TPAC 2017.
 ([Slide of the presentation](https://github.com/WICG/spatial-navigation/blob/master/docs/Spatial%20Navigation%20in%20the%20Web%20(LG%20Electronics).pdf))
 
@@ -67,3 +69,6 @@ nav-loop: auto | no-repeat | repeat
 - If `nav-loop: repeat` is applied to the element E, the DOM subtree rooted at E is eligible to participate in the focus looping for any scrollable area created by E.
   - Let the element A is the first child node, and the element Z is the last child node in the DOM subtree rooted at E.
   - If the currently focused element is Z and there is an input from the :arrow_down: (down-arrow key), the focus is moved to A.
+
+# Demo
+- [Calendar App using the proposed spatial navigation features](https://wicg.github.io/spatial-navigation/demo/calendar/)
