@@ -8,7 +8,7 @@ I'm requesting a TAG review of:
     * [explainer](https://wicg.github.io/spatial-navigation/explainer.html)
     * [Overview section in the spec](https://wicg.github.io/spatial-navigation/#overview)
     * Several examples in the spec, including sample code [in the api section](https://wicg.github.io/spatial-navigation/#js-api)
-    * [Polyfill](https://wicg.github.io/spatial-navigation/polyfill/) (this is early stage, has bugs, and is not fully spec compliant yet. We do not request a review of the polyfill, but it may be useful to try things out).
+    * [Polyfill](https://github.com/WICG/spatial-navigation/tree/master/polyfill) (this is early stage, has bugs, and is not fully spec compliant yet. We do not request a review of the polyfill, but it may be useful to try things out).
     * [Demo page using the polyfill](https://wicg.github.io/spatial-navigation/demo/blog/)
   - Tests: just starting, [there a few tests in our wicg repo](https://github.com/WICG/spatial-navigation/tree/master/tests). Will submit to WPT later.
   - Primary contacts: http://github.com/frivoal/ &amp; http://github.com/jihyerish/
