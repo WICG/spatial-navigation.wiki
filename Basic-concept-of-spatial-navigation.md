@@ -12,16 +12,12 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 # Core Features
 ## 1. Spatial focus navigation heuristic
   * Feature: The basic spatial navigation behavior supported by the browser.
-## 2. Activating Spatial Navigation: 'spatial-navigation'
-  * Feature: Make sure that spatial navigation works on the page.
-  * Issue
-    * Do we need 'deactive' feature?
-    * If the browser supports spatial navigation, is this feature needed?
-## 3. Creating container: 'spatnav-container'
+
+## 2. Creating container: 'spatnav-container'
   * Feature: Make the elements within a container take higher priority when searching the best candidate.
   * Issue
     * Do we need 'delegate focus' option for the container?
-## 4. NavigationEvent
+## 3. NavigationEvent
   * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling, nothing)_.
     * Moving the focus: `navbeforefocus`
     * Scrolling: `navbeforescroll`
@@ -33,7 +29,7 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
     * SpatNav customization      
       * Using `navnotarget`: When there is any candidate at the end of scroll, move the focus to the first element within the spatnav container. (related to the previously proposed "nav-loop")
 
-## 5. JS API
+## 4. JS API
   * Feature: Find the best candidate which will gain the focus.
   * Purpose
     * Cover the edge cases of SpatNav heuristic
