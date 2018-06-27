@@ -13,10 +13,13 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 ## 1. Spatial focus navigation heuristic
   * Feature: The basic spatial navigation behavior supported by the browser.
 
-## 2. Creating container: 'spatnav-container'
-  * Feature: Make the elements within a container take higher priority when searching the best candidate.
+## 2. Creating container: 'spatial-navigation-contain'
+  * Feature: Make the elements within a container take higher priority when searching for the best candidate.
+  * Basically, the element specified with this property isn't focusable. It needs to be specified with tabindex for being a focusable element.
+
   * Issue
     * Do we need 'delegate focus' option for the container?
+
 ## 3. NavigationEvent
   * Feature: Fire before the arrow key triggers some _behavior (moving the focus, scrolling, nothing)_.
     * Moving the focus: `navbeforefocus`
