@@ -1,8 +1,10 @@
 # Preconditions
 _SpatNav Spec is too complicated, so we need to list up the preconditions for the spec._
-
 - The default container is the document element of a browsing context’s document (not limited to the top-level browsing context) or a scroll container.
-- The scrollable area is focusable.
+- Focusable elements in spatnav
+   - The browsing context is focusable.
+   - The scrollable area is focusable.
+   - The negative integer value of tabindex makes the element be omitted from the spatial navigation order.
 - Candidates are focusable elements which are visible within the scrollport of a specific container.
 
 ## Points to be considered
