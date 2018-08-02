@@ -5,6 +5,7 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
    - The browsing context is focusable.
    - The scrollable area is focusable.
    - The negative integer value of tabindex makes the element be omitted from the spatial navigation order.
+     - NOTE: There are several elements which the tabindex focus flag be set: (https://html.spec.whatwg.org/multipage/interaction.html#specially-focusable)
 - Candidates are focusable elements which are visible within the scrollport of a specific container.
 
 ## Points to be considered
