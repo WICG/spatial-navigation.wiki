@@ -18,7 +18,8 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
   - From the startingPoint, spatnav finds the best candidate depends on the direction.
 - [spatial navigation starting point](https://wicg.github.io/spatial-navigation/#spatial-navigation-starting-point): The starting point that is specified by UA. 
   - For example, if UA defines clicking the element can change the starting point,
-    then the clicked element becomes 
+    then the clicked element becomes
+- [spatial navigation focus container](https://wicg.github.io/spatial-navigation/#spatial-navigation-focus-container)(a.k.a. spatnav container): The group of focusable elements which can navigate via spatnav
 
 # Core Features
 ## 1. Spatial focus navigation heuristic
