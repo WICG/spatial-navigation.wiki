@@ -9,17 +9,16 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
      - The element with tabindex=-1 is omitted from the spatial navigation order but, if there is a focusable child element, it will be included in the spatial navigation order.
 - Candidates are focusable elements which are visible within the scrollport of a specific container.
 
+## Points to be considered
+- Does the spatnav container delegates focus to the element inside it?
+- Do candidates need to consider the invisible focusable element within the spatnav container?
+
 # Terminology
 - startingPoint: [The currently focused area of a top-level browsing context](https://html.spec.whatwg.org/multipage/interaction.html#currently-focused-area-of-a-top-level-browsing-context). (Searching origin)
   - From the startingPoint, spatnav finds the best candidate depends on the direction.
 - [spatial navigation starting point](https://wicg.github.io/spatial-navigation/#spatial-navigation-starting-point): The starting point that is specified by UA. 
   - For example, if UA defines clicking the element can change the starting point,
     then the clicked element becomes 
-
-
-## Points to be considered
-- Does the spatnav container delegates focus to the element inside it?
-- Do candidates need to consider the invisible focusable element within the spatnav container?
 
 # Core Features
 ## 1. Spatial focus navigation heuristic
