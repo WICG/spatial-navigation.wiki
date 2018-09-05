@@ -10,10 +10,9 @@ _SpatNav Spec is too complicated, so we need to list up the preconditions for th
 - Candidates are focusable elements which are visible within the scrollport of a specific container.
 
 # Terminology
-- startingPoint: The currently focused element. (Searching origin)
+- startingPoint: [The currently focused area of a top-level browsing context](https://html.spec.whatwg.org/multipage/interaction.html#currently-focused-area-of-a-top-level-browsing-context). (Searching origin)
   - From the startingPoint, spatnav finds the best candidate depends on the direction.
-- spatial navigation starting point
-  - The starting point that is specified by UA. 
+- [spatial navigation starting point](https://wicg.github.io/spatial-navigation/#spatial-navigation-starting-point): The starting point that is specified by UA. 
   - For example, if UA defines clicking the element can change the starting point,
     then the clicked element becomes 
 
