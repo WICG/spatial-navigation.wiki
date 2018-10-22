@@ -23,7 +23,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
         the focus moves to the shadow host.
 
   - Pressing the up-arrow key or down-arrow key
-    - The focus remains at the same input field, and the arrow key
+    - The focus remains at the same input field and the arrow key
       works for selecting the value of it.
     </td>
   </tr>
@@ -43,13 +43,13 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     - If there is no more input field for the focus to move, 
         the focus moves to the shadow host.
   - Pressing the up-arrow key or down-arrow key
-    - The focus remains at the same input field, and the arrow key
+    - The focus remains at the same input field and the arrow key
       works for selecting the value of it.
     </td>
   </tr>
 <tr></tr>
   <tr>
-    <td align="center">HTMLInputElement (type = 'text', 'email', 'search', 'tel', 'url')</td>
+    <td align="center">HTMLInputElement (type = 'email', 'password', 'search', 'tel', 'text', 'url')</td>
     <td align="center">cursor control</td>
     <td>
 
@@ -120,7 +120,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The whole exsiting text in the element is selected and 
+ - The whole existing text in the element is selected and 
     the focus moves to it.
 
 * Moving the focus inside the element
@@ -188,11 +188,10 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
 
 * Moving the focus inside the element
  - Pressing the arrow keys
-     - The focus moves to the closet item inside the  radio group
+     - The focus moves to the closest item inside the  radio group
        in the corresponding direction.
     - If there is no more item for the focus to move, 
-       the focus moves to the closet element outside the radio group
-       in the corresponding direction.
+       the focus moves to the closet element outside the radio group in the corresponding direction.
  - Note: Pressing the arrow keys doesn't work for the selecting the item.
              (The space or enter key may work for the selection.)
     </td>
@@ -210,14 +209,13 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
   - NOTE: Pressing the enter key opens the drop down list.
   - Pressing the left-arrow key or the right-arrow key
     - If the drop down list is being opened, 
-        the focus moves to the shadow host and the list is closed.
+        the focus moves to the shadow host and the list are closed.
        Otherwise, NaN.
  - Pressing the up-arrow key
     - If the drop down list is being opened, 
         the focus moves to the item in the list in the corresponding direction.
-       Otherwise, the focus moves to the closet element
-       in the corresponding direction.
-    - If the focus reaches to the first item in the list, 
+       Otherwise, the focus moves to the closest element in the corresponding direction.
+    - If the focus reaches the first item in the list, 
        the list is closed and the focus moves to the shadow host.
  - Pressing the down-arrow key
     - If the drop down list is being opened, 
@@ -246,15 +244,13 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
  - Pressing the up-arrow key
     - If the drop down list is being opened, 
         the focus moves to the item in the list in the corresponding direction.
-       Otherwise, the focus moves to the closet element
-       in the corresponding direction.
+       Otherwise, the focus moves to the closest element in the corresponding direction.
     - If the focus reaches to the first item in the list, 
        the list is closed and the focus moves to the shadow host.
  - Pressing the down-arrow key
     - If the drop down list is being opened, 
         the focus moves to the item in the list in the corresponding direction.
-       Otherwise, the focus moves to the closet element
-       in the corresponding direction.
+       Otherwise, the focus moves to the closest element in the corresponding direction.
     - If the focus reaches to the last item in the list, 
        the list is closed and the focus moves to the shadow host.
     </td>
