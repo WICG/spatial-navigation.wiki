@@ -42,9 +42,12 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     - The focus moves the closet input field in the direction.
     - If there is no more input field for the focus to move, 
         the focus moves to the shadow host.
-  - Pressing the up-arrow key or down-arrow key
-    - The focus remains at the same input field and the arrow key
-      works for selecting the value of it.
+  - Pressing the up-arrow key 
+    - If the whole text is selected, the focus moves the start position of the text.
+    - From the existing number in the text, the number increases.
+  - Pressing the down-arrow key
+    - If the whole text is selected, the focus moves the end position of the text.
+    - From the existing number in the text, the number decrease.
     </td>
   </tr>
 <tr></tr>
@@ -64,18 +67,18 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
        Otherwise, the cursor moves to the left.
     - If the cursor is at the start position of the text,
         the focus moves to the shadow host.
- - Pressing the right-arrow key
+  - Pressing the right-arrow key
     - If the whole text is selected, the cursor moves the end position
        of the text.
        Otherwise, the cursor moves to the right.
     - If the cursor is at the end position of the text,
         the focus moves to the shadow host.
- - Pressing the up-arrow key
+  - Pressing the up-arrow key
     - If the whole text is selected or the cursor is at the end position of the text, 
        the focus moves the start position of the text.
     - If the cursor is at the start position of the text, 
        the focus moves to the shadow host.
- - Pressing the down-arrow key
+  - Pressing the down-arrow key
     - If the whole text is selected or the cursor is at the start position of the text, 
        the focus moves the end position of the text.
     - If the cursor is at the end position of the text, 
@@ -102,7 +105,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
         the focus moves to the shadow host.
     - If the cursor is at the start position of the text of the nth(n > 1) line,
         the focus moves to the end position of the (n-1)th line.
- - Pressing the right-arrow key
+  - Pressing the right-arrow key
     - If the whole text is selected, the cursor moves the end position
        of the text of the last line.
        Otherwise, the cursor moves to the right.
@@ -110,14 +113,14 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
         the focus moves to the shadow host.
     - If the cursor is at the start position of the text of the nth(n > 1) line,
         the focus moves to the end position of the (n-1)th line.
- - Pressing the up-arrow key
+  - Pressing the up-arrow key
     - If the whole text is selected or the cursor is at the end position of the text, 
        the focus moves the start position of the text of the first line.
     - If the cursor is at the start position of the text of the nth(n > 1) line,
        the focus moves to the start position of the text of the (n-1)th line.
     - If the cursor is at the start position of the text of the first line,
        the focus moves to the shadow host.
- - Pressing the down-arrow key
+  - Pressing the down-arrow key
     - If the whole text is selected or the cursor is at the start position of the text, 
        the focus moves the end position of the text of the last line.
     - If the cursor is at the end position of the text of the nth(n >= 1) line,
@@ -140,7 +143,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     - If the slider box is at the position of the min value, 
       the focus moves to the shadow host.
       Otherwise, the slider box moves to the left.
- - Pressing the right-arrow key or the down-arrow key
+  - Pressing the right-arrow key or the down-arrow key
     - If the slider box is at the position of the max value, 
       the focus moves to the shadow host.
       Otherwise, the slider box moves to the right.
@@ -183,11 +186,11 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     - If the drop down list is being opened, 
         the focus moves to the shadow host.
        Otherwise, NaN.
- - Pressing the up-arrow key
+  - Pressing the up-arrow key
     - If the drop down list is being opened, 
         the focus moves to one of the items on the list with looping.
        Otherwise, the focus moves to the shadow host.
- - Pressing the down-arrow key
+  - Pressing the down-arrow key
     - If the drop down list is being opened, 
         the focus moves to one of the items on the list with looping.
        Otherwise, the drop down list will be opened.
@@ -208,13 +211,13 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     - If the drop down list is being opened, 
         the focus moves to the shadow host and the list are closed.
        Otherwise, NaN.
- - Pressing the up-arrow key
+  - Pressing the up-arrow key
     - If the drop down list is being opened, 
         the focus moves to the item in the list in the corresponding direction.
        Otherwise, the focus moves to the closest element in the corresponding direction.
     - If the focus reaches the first item in the list, 
        the list is closed and the focus moves to the shadow host.
- - Pressing the down-arrow key
+  - Pressing the down-arrow key
     - If the drop down list is being opened, 
         the focus moves to the item in the list in the corresponding direction.
        Otherwise, the focus moves to the closest element in the corresponding direction.
