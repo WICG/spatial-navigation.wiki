@@ -54,7 +54,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The whole existing text in the element is selected and 
+  - The whole existing text in the element is selected and 
     the focus moves to it.
 
 * Moving the focus inside the element
@@ -89,7 +89,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The whole existing text in the element is selected and 
+  - The whole existing text in the element is selected and 
     the focus moves to it.
 
 * Moving the focus inside the element
@@ -120,7 +120,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The whole existing text in the element is selected and 
+  - The whole existing text in the element is selected and 
     the focus moves to it.
 
 * Moving the focus inside the element
@@ -163,10 +163,10 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The focus moves to the slider box.
+  - The focus moves to the slider box.
 
 * Moving the focus inside the element
- - Pressing the left-arrow key or the up-arrow key
+  - Pressing the left-arrow key or the up-arrow key
     - If the slider box is at the position of the min value, 
       the focus moves to the shadow host.
       Otherwise, the slider box moves to the left.
@@ -184,10 +184,10 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The focus moves to the first item of the radio group.
+  - The focus moves to the first item of the radio group.
 
 * Moving the focus inside the element
- - Pressing the arrow keys
+  - Pressing the arrow keys
      - The focus moves to the closest item inside the  radio group
        in the corresponding direction.
     - If there is no more item for the focus to move, 
@@ -203,7 +203,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The focus moves to the shadow host of the element.
+  - The focus moves to the shadow host of the element.
 
 * Moving the focus inside the element
   - NOTE: Pressing the enter key opens the drop down list.
@@ -233,7 +233,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
- - The focus moves to the shadow host of the element.
+  - The focus moves to the shadow host of the element.
 
 * Moving the focus inside the element
   - NOTE: Pressing the enter key opens the drop down list.
