@@ -82,37 +82,7 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
        the focus moves to the shadow host.
     </td>
   </tr>
-<tr></tr>
-  <tr>
-    <td align="center">HTMLInputElement (type = 'number')</td>
-    <td align="center">cursor and spinner control</td>
-    <td>
 
-* Entering the focus to the element
-  - The whole existing text in the element is selected and 
-    the focus moves to it.
-
-* Moving the focus inside the element
-  - Pressing the left-arrow key
-    - If the whole text is selected, the cursor moves the start position
-       of the text.
-       Otherwise, the cursor moves to the left.
-    - If the cursor is at the start position of the text,
-        the focus moves to the shadow host.
- - Pressing the right-arrow key
-    - If the whole text is selected, the cursor moves the end position
-       of the text.
-       Otherwise, the cursor moves to the right.
-    - If the cursor is at the end position of the text,
-        the focus moves to the shadow host.
- - Pressing the up-arrow key
-    - If the whole text is selected, the focus moves the start position of the text.
-    - From the existing number in the text, the number increases.
- - Pressing the down-arrow key
-    - If the whole text is selected, the focus moves the end position of the text.
-    - From the existing number in the text, the number decrease.
-    </td>
-  </tr>
 <tr></tr>
   <tr>
     <td align="center">HTMLTextArea</td>
@@ -203,27 +173,24 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
     <td>
 
 * Entering the focus to the element
-  - The focus moves to the shadow host of the element.
+  - The focus moves to the element and the cursor is shown.
 
 * Moving the focus inside the element
-  - NOTE: Pressing the enter key opens the drop down list.
+  - NOTE: 
+    - Pressing the down arrow key opens the drop down list
+    - If the element is in the editing mode, it works as the single line text type input element
   - Pressing the left-arrow key or the right-arrow key
     - If the drop down list is being opened, 
-        the focus moves to the shadow host and the list are closed.
+        the focus moves to the shadow host.
        Otherwise, NaN.
  - Pressing the up-arrow key
     - If the drop down list is being opened, 
-        the focus moves to the item in the list in the corresponding direction.
-       Otherwise, the focus moves to the closest element in the corresponding direction.
-    - If the focus reaches the first item in the list, 
-       the list is closed and the focus moves to the shadow host.
+        the focus moves to one of the items on the list with looping.
+       Otherwise, the focus moves to the shadow host.
  - Pressing the down-arrow key
     - If the drop down list is being opened, 
-        the focus moves to the item in the list in the corresponding direction.
-       Otherwise, the focus moves to the closet element
-       in the corresponding direction.
-    - If the focus reaches to the last item in the list, 
-       the list is closed and the focus moves to the shadow host.
+        the focus moves to one of the items on the list with looping.
+       Otherwise, the drop down list will be opened.
     </td>
   </tr>
 <tr></tr>
@@ -239,13 +206,13 @@ Test page: https://wicg.github.io/spatial-navigation/demo/sample/heuristic_input
   - NOTE: Pressing the enter key opens the drop down list.
   - Pressing the left-arrow key or the right-arrow key
     - If the drop down list is being opened, 
-        the focus moves to the shadow host and the list is closed.
+        the focus moves to the shadow host and the list are closed.
        Otherwise, NaN.
  - Pressing the up-arrow key
     - If the drop down list is being opened, 
         the focus moves to the item in the list in the corresponding direction.
        Otherwise, the focus moves to the closest element in the corresponding direction.
-    - If the focus reaches to the first item in the list, 
+    - If the focus reaches the first item in the list, 
        the list is closed and the focus moves to the shadow host.
  - Pressing the down-arrow key
     - If the drop down list is being opened, 
